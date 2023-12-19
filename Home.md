@@ -1,6 +1,6 @@
 Product Hunt definitely *is* a great place to launch a developer tool.
 
-Many developer-first products successfully launched there, and you can [find examples here](https://github.com/fmerian/awesome-product-hunt) in the README file.
+Many developer-first products successfully launched there, and you can [find examples here](https://github.com/fmerian/awesome-product-hunt?tab=readme-ov-file#examples) in the README file.
 
 This repository includes resources, templates, and success stories, to help you prep your launch, find inspiration and enjoy your launch day.
 
