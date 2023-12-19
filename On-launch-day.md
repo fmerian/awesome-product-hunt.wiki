@@ -3,7 +3,7 @@
 - [ ] Highlight the best comments; // You can award up to three comments per launch;
 - [ ] Share comments on your socials for compound effect.
 
-## additional notes
+**additional notes**
 
 - Product Hunt hides upvotes for the first 4 hours of the day (until 4 AM PST);
 - Add `/launch-day` to the end of your URL to get to a dashboard where you can monitor your entire launch from;
