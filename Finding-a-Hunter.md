@@ -6,4 +6,4 @@ You may need a Hunter to launch on Product Hunt for three main reasons:
 
 When done right, a Hunter is a catalyst for your launch.
 
-- [ ] **If you enjoyed this Product Hunt tips, please do [repost this ↗︎](https://twitter.com/fmerian/status/1737450339824238977)**
+- **If you enjoyed this Product Hunt tips, please do [repost this ↗︎](https://twitter.com/fmerian/status/1737450339824238977)**
