@@ -4,6 +4,6 @@ Many developer-first products successfully launched there, and you can [find exa
 
 This repository includes resources, templates, and success stories, to help you prep your launch, find inspiration and enjoy your launch day.
 
-In this wiki, you'll find additional notes, insights, and best practices.
+In this wiki, you'll find additional notes, insights, and best practices in a bit-sized format.
 
 Enjoy!
