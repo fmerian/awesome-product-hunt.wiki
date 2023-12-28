@@ -6,4 +6,4 @@ Launching on Product Hunt isn't a one-time opportunity.
 
 Keep launching.
 
-[Repost this ↗︎](https://twitter.com/fmerian/status/1676554020348100610)
+- **If you enjoyed this Product Hunt tips, please do [repost this ↗︎](https://twitter.com/fmerian/status/1676554020348100610)**
