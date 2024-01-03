@@ -4,6 +4,12 @@ Many developer-first products successfully launched there, and you can [find exa
 
 This repository includes resources, templates, and success stories, to help you prep your launch, find inspiration and enjoy your launch day.
 
-In this wiki, you'll find additional notes, insights, and best practices in a bit-sized format.
+**In this wiki, you'll find additional notes, insights, and best practices in a bit-sized format.**
+
+**contents**
+
+- [Finding a Hunter](https://github.com/fmerian/awesome-product-hunt/wiki/Finding-a-Hunter)
+- [On launch day](https://github.com/fmerian/awesome-product-hunt/wiki/on-launch-day)
+- [Keep launching](https://github.com/fmerian/awesome-product-hunt/wiki/keep-launching)
 
 Enjoy!
