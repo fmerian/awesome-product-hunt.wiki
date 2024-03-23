@@ -8,9 +8,10 @@ This repository includes resources, templates, and success stories, to help you 
 
 **contents**
 
-- [Setting up the launchpad](https://github.com/fmerian/awesome-product-hunt/wiki/setting-up-the-launchpad)
-- [Finding a Hunter](https://github.com/fmerian/awesome-product-hunt/wiki/finding-a-hunter)
-- [On launch day](https://github.com/fmerian/awesome-product-hunt/wiki/on-launch-day)
-- [Keep launching](https://github.com/fmerian/awesome-product-hunt/wiki/keep-launching)
+1. [Setting up the launchpad](https://github.com/fmerian/awesome-product-hunt/wiki/setting-up-the-launchpad)
+2. [Finding a Hunter](https://github.com/fmerian/awesome-product-hunt/wiki/finding-a-hunter)
+3. [Warming up](https://github.com/fmerian/awesome-product-hunt/wiki/warming-up)
+4. [On launch day](https://github.com/fmerian/awesome-product-hunt/wiki/on-launch-day)
+5. [Keep launching](https://github.com/fmerian/awesome-product-hunt/wiki/keep-launching)
 
 Enjoy!
