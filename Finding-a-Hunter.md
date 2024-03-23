@@ -1,4 +1,4 @@
-You may need a Hunter to launch on Product Hunt for three main reasons:
+If finding a Hunter isn't a requirement per se, you may need one for three main reasons:
 
 1. A Hunter reviews your inputs, gives honest, brutal feedback, and suggests improvements and optimizations;
 1. A Hunter leverages network on launch day by promoting your launch on socials;
