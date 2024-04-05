@@ -1,1 +1,1 @@
-Follow me [@fmerian on X](https://x.com/fmerian) for more insights
+Follow me [@fmerian on 𝕏](https://x.com/fmerian) for more insights
