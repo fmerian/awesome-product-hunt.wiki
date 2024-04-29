@@ -14,4 +14,4 @@ When submitting a new product on Product Hunt, you can mark it as pre-launch.
 
 Launching multiple times creates a tailwind. Keep launching.
 
-- **If you enjoyed this Product Hunt tip, do [repost this ↗︎](https://twitter.com/fmerian/status/1676554020348100610)**
+**If you enjoyed this Product Hunt tip, do [repost this ↗︎](https://twitter.com/fmerian/status/1676554020348100610)**
