@@ -22,4 +22,4 @@ During the day, upvote and reply to every comment. Make this day an opportunity 
 - Add `/launch-day` to the end of your URL to get to a dashboard where you can monitor your entire launch from;
 - Don't explicitly ask for upvotes or spam with cold DMs and emails. Keep it genuine.
 
-Looking for inspiration? [See examples here](https://github.com/fmerian/awesome-product-hunt?tab=readme-ov-file#examples).
+**Looking for inspiration? [See examples here](https://github.com/fmerian/awesome-product-hunt?tab=readme-ov-file#examples).**
