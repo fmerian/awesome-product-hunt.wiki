@@ -1,4 +1,6 @@
-To start, below are the required inputs to submit a new product on Product Hunt. You can find them [here](https://git.new/meow/launch) to get started.
+To start, below are the required inputs to submit a new product on Product Hunt. 
+
+You can find them [here](https://git.new/meow/launch) to get started.
 
 **copy**
 
