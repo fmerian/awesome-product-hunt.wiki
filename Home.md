@@ -1,5 +1,9 @@
 Product Hunt definitely *is* a great place to launch a developer tool.
 
+According to [similarweb.com](https://www.similarweb.com/website/producthunt.com/#overview), it gets 4.8 million unique visitors every month.
+
+Not only is it a great place to get featured for the day, Product Hunt also is a search engine, a [newsletter with 800K+ subscribers](https://www.producthunt.com/newsletters), and a community.
+
 Many developer-first products successfully launched there, and you can [find examples here](https://github.com/fmerian/awesome-product-hunt?tab=readme-ov-file#examples) in the README file.
 
 This repository includes resources, templates, and success stories, to help you prep your launch, find inspiration and enjoy your launch day.
