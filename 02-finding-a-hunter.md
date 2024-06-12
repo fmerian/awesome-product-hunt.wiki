@@ -13,4 +13,4 @@ If finding a Hunter isn't a requirement _per se_, you may need one for three mai
 
 When done right, a Hunter is a catalyst for your launch.
 
-**If you enjoyed this Product Hunt tip, please do [repost this ↗︎](https://twitter.com/fmerian/status/1737450339824238977)**
+**If you enjoyed this pro tip, please do [repost this](https://twitter.com/fmerian/status/1737450339824238977)**
