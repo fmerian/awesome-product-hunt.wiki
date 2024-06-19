@@ -6,9 +6,9 @@ Not only is it a great place to get featured for the day, Product Hunt also is a
 
 Many developer-first products successfully launched there, and you can [find examples here](https://github.com/fmerian/awesome-product-hunt?tab=readme-ov-file#examples) in the README file.
 
-This repository includes resources, [templates](https://github.com/fmerian/awesome-product-hunt/blob/main/product-hunt-launch-kit.md) and [stories](https://github.com/fmerian/awesome-product-hunt?tab=readme-ov-file#resources), to help you prep your launch, find inspiration and enjoy your launch day.
+This repository includes [templates](https://github.com/fmerian/awesome-product-hunt/blob/main/product-hunt-launch-kit.md) and [stories](https://github.com/fmerian/awesome-product-hunt?tab=readme-ov-file#resources) to help you prep your launch — and _enjoy it._
 
-**In this wiki, you'll find additional notes, insights, and best practices in a bit-sized format.**
+**In this wiki, you'll find additional insights in a bit-sized format.**
 
 **contents**
 
