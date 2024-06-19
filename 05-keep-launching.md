@@ -12,6 +12,4 @@ When submitting a new product on Product Hunt, you can mark it as pre-launch.
 - Supabase: 10 launches in 3 years; 
 - Raycast: 9 launches in 3 years.
 
-Launching multiple times creates a tailwind. Keep launching.
-
-**If you enjoyed this pro tip, do [repost this](https://twitter.com/fmerian/status/1676554020348100610)**
+**Launching multiple times creates a tailwind. Keep launching. — [Repost this ↗︎](https://twitter.com/fmerian/status/1676554020348100610)**
