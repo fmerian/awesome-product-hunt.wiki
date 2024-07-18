@@ -12,3 +12,5 @@ If finding a Hunter isn't a requirement _per se_, you may need one for three mai
 1. A Hunter supports on launch day by upvoting and replying to comments.
 
 **When done right, a Hunter is a catalyst for your launch. — [Repost this ↗︎](https://twitter.com/fmerian/status/1737450339824238977)**
+
+Learn more in [this post on dev.to ↗︎](https://dev.to/fmerian/the-anatomy-of-a-launch-plan-5885#finding-a-hunter)
