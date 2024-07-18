@@ -18,4 +18,6 @@ This repository includes [templates](https://github.com/fmerian/awesome-product-
 4. [On launch day](https://github.com/fmerian/awesome-product-hunt/wiki/04-on-launch-day)
 5. [Keep launching](https://github.com/fmerian/awesome-product-hunt/wiki/05-keep-launching)
 
+**Read [this series on dev.to](https://dev.to/fmerian/series/27917) for more details.**
+
 Enjoy!
