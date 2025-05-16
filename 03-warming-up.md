@@ -13,10 +13,11 @@ In [this file](https://git.new/meow/community), I suggest some ideas to leverage
 - [ ] List some key elements to play and mix
 - [ ] Include links to posts and comments for inspiration
 
-**Pro tip: use a URL shortener like [Dub](https://mktto.dev/dub) as a backdoor edit button.**
-
-- Create your short, memorable URL
-- Link it to your Coming Soon page, e.g. `/products/{yourProduct}`
-- Update it on launch day, e.g. `/posts/{yourProduct}`
+> [!TIP]
+> **Use a URL shortener like [Dub](https://mktto.dev/dub) as a backdoor edit button.**
+>
+> - Create your short, memorable URL
+> - Link it to your Coming Soon page, e.g. `/products/{yourProduct}`
+> - Update it on launch day, e.g. `/posts/{yourProduct}`
 
 Enjoy your launch day!
