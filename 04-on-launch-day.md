@@ -2,10 +2,11 @@ Launching on Product Hunt is a 24-hour race, and it starts at 12:01 AM PST.
 
 For the first 4 hours of the day, Product Hunt hides upvotes and sorts the homepage randomly. According to [Product Hunt](https://www.producthunt.com/stories/let-s-talk-about-spam), this should give products "a more distributed chance at exposure early." Your objective is to rank in the Top 5 within that time to maximize exposure.
 
-**Pro tip**: use [hunted.space](https://hunted.space/) to monitor your launch day in real time.
-```
-https://hunted.space/dashboard/{yourProduct}
-```
+> [!TIP]
+> Use [hunted.space](https://hunted.space/) to monitor your launch day in real time.
+> ```
+> https://hunted.space/dashboard/{yourProduct}
+> ```
 
 During the day, upvote and reply to every comment. Make this day an opportunity to engage: start conversations and ask for feedback.
 
