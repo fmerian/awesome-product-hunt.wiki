@@ -1,1 +1,1 @@
-Follow me [@fmerian on 𝕏](https://x.com/fmerian) for more insights
+Read the [full playbook](https://git.new/meow/guide). Follow me [@fmerian on 𝕏](https://x.com/fmerian) for more insights. Book a [1-hour AMA session](https://cal.link/fmerian).
